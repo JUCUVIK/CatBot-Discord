@@ -1,0 +1,17 @@
+# --- Secretos y Entorno ---
+.env
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# --- Sistema Operativo y Editor ---
+.ds_store
+.vscode/
+.idea/
+
+# --- Configuración de Despliegue ---
+discloud.config
