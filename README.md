@@ -1,10 +1,10 @@
 # CatBot
 
-Discord bot para buscar y compartir fotos SFW de gatos usando TheCatAPI.
+Discord bot para buscar y compartir fotos de gatos usando TheCatAPI.
 
 ## Configuración local
 
-1. Crea un `.env` (o copia `.env.example`) con:
+1. Crea un `.env` con:
    ```env
    DISCORD_TOKEN=tu_token
    COMMAND_PREFIX=!
